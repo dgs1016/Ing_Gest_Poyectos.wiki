@@ -1,1 +1,3 @@
-Welcome to the Ing_Gest_Poyectos wiki!
+# Introducción.
+# El ciclo Scrum.
+# Principios y valores scrum.
