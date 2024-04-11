@@ -1,4 +1,6 @@
-# Términos ciclo Scrum
+# Términos de la introducción
+
+# Términos del ciclo Scrum
 
 1.Equipo Scrum: El equipo que ejecuta el trabajo, compuesto por roles como Desarrollador, Propietario del Producto y Scrum Master.
 
@@ -24,3 +26,5 @@ establecidos.
 11.Retrospectiva del sprint: Reunión realizada al final de cada sprint para reflexionar sobre el proceso de trabajo y identificar áreas de mejora, con el objetivo de optimizar el funcionamiento del equipo en futuras iteraciones.
 
 12.Estimación sin puntos de historia: Método alternativo de estimación que no utiliza puntos de historia, sino otras unidades de medida (como horas o días) para evaluar el esfuerzo necesario para completar una tarea.
+
+# Términos del principio y valores scrum
