@@ -1,3 +1,5 @@
+# Términos ciclo Scrum
+
 1.Equipo Scrum: El equipo que ejecuta el trabajo, compuesto por roles como Desarrollador, Propietario del Producto y Scrum Master.
 
 2.Pila del Producto: Una lista de requisitos priorizados desde el punto de vista del cliente, que representa todo lo que se espera del producto.
