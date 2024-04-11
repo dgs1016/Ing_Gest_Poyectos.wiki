@@ -1,5 +1,6 @@
 # Términos de la introducción
 
+
 # Términos del ciclo Scrum
 
 1.Equipo Scrum: El equipo que ejecuta el trabajo, compuesto por roles como Desarrollador, Propietario del Producto y Scrum Master.
