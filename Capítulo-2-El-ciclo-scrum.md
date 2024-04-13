@@ -25,4 +25,9 @@
 12.Estimación sin puntos de historia: Método alternativo de estimación que no utiliza puntos de historia, sino otras unidades de medida (como horas o días) para evaluar el esfuerzo necesario para completar una tarea.
 # Diagrama conceptual.
 # Preguntas de comprensión.
+1. ¿Cuáles son los tres roles principales en el marco Scrum y cuál es la responsabilidad de cada uno?
+2. ¿Cuáles son los tres artefactos clave en Scrum y cuál es el propósito de cada uno?
+3. ¿Cuáles son los cinco eventos fundamentales en Scrum y qué ocurre durante cada uno de ellos?
+4. ¿Cuáles son las tres preguntas que se buscan responder durante la reunión de planificación del sprint?
+5. ¿Qué papel desempeña el propietario del producto en la primera mitad de la reunión de planificación del sprint?
 # Enlaces de interés.
