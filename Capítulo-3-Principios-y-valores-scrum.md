@@ -1,5 +1,18 @@
-# Resumen de contenidos
-# Glosario de términos
+# Resumen de contenidos.
+Scrum, como marco de trabajo ágil, se sustenta en una serie de principios y valores que son fundamentales para su correcta implementación y éxito. Estos principios actúan como pilares sobre los cuales se construyen las prácticas y herramientas de Scrum, mientras que los valores influyen en la cultura organizativa que rodea su aplicación.
+Los principios de Scrum abarcan varios aspectos clave:
+1.	Entrega de valor: Este principio se centra en la importancia de entregar valor al cliente de manera temprana y continua. Se destaca la colaboración estrecha con el cliente para comprender su visión y priorizar el trabajo en consecuencia.
+2.	Mejora continua: Scrum promueve la reflexión constante sobre los métodos de trabajo y la búsqueda activa de oportunidades para mejorar tanto los procesos como los productos o servicios entregados.
+3.	Desarrollo iterativo e incremental: En lugar de seguir un plan detallado desde el principio, Scrum aboga por un enfoque iterativo e incremental, comenzando con un "mínimo viable" y construyendo sobre él en sucesivas iteraciones.
+4.	Ritmo de trabajo sostenible: Se enfoca en mantener un ritmo de trabajo que evite la expansión excesiva del esfuerzo y la presión por cumplir con plazos ajustados, lo que puede conducir a resultados de baja calidad.
+5.	Atención continua a la excelencia: Scrum promueve el uso de técnicas que garanticen la calidad del trabajo realizado y permitan la detección temprana de errores.
+6.	Operativa visible: La transparencia y el intercambio claro de información son fundamentales para facilitar la colaboración efectiva y la identificación temprana de obstáculos.
+7.	Cadencia y sincronización global: Este principio se vuelve especialmente relevante cuando se trabaja con múltiples equipos o proyectos relacionados, ya que busca prever la frecuencia de reuniones y fechas de entrega para una coordinación efectiva.
+En cuanto a los valores de Scrum, se destacan aspectos como la asertividad, la valoración del talento, la claridad, la confianza, la estructura desjerarquizada y el propósito común. Estos valores influyen en la cultura organizativa y pueden acelerar o frenar el éxito de la implementación de Scrum en una empresa.
+Además de los principios y valores, Scrum se apoya en roles definidos, artefactos y eventos específicos que facilitan su implementación. Entre los roles se encuentran el Propietario del Producto, el Equipo de Desarrollo y el Scrum Master, cada uno con responsabilidades específicas. Los artefactos, como la Pila del Producto y la Pila del Sprint, son herramientas que facilitan la gestión del trabajo y la entrega de valor. Los eventos, como la Reunión de Planificación del Sprint y la Revisión del Sprint, son momentos clave para la colaboración y la toma de decisiones.
+Finalmente, Scrum también permite la flexibilidad mediante la adopción de prácticas adicionales que se adapten a las necesidades específicas del equipo o proyecto, como el Gráfico Burn Down y la Estimación de Póquer, entre otras. En resumen, Scrum es un marco de trabajo ágil completo que se basa en principios, valores, roles, artefactos, eventos y prácticas que trabajan en conjunto para impulsar el éxito de los proyectos de desarrollo de software y más allá.
+
+# Glosario de términos.
 # Diagrama conceptual.
 # Preguntas de comprensión.
 # Enlaces de interés.
