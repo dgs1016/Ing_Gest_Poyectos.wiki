@@ -9,3 +9,4 @@ Además, el Manifiesto Ágil incluye 12 principios que refuerzan la satisfacció
 # Diagrama conceptual.
 # Preguntas de comprensión.
 # Enlaces de interés.
+https://www.scrummanager.com/blog/author/marta/page/2/
