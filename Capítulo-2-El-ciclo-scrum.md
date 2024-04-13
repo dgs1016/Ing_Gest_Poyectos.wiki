@@ -25,9 +25,16 @@
 12.Estimación sin puntos de historia: Método alternativo de estimación que no utiliza puntos de historia, sino otras unidades de medida (como horas o días) para evaluar el esfuerzo necesario para completar una tarea.
 # Diagrama conceptual.
 # Preguntas de comprensión.
-1. ¿Cuáles son los tres roles principales en el marco Scrum y cuál es la responsabilidad de cada uno?
-2. ¿Cuáles son los tres artefactos clave en Scrum y cuál es el propósito de cada uno?
-3. ¿Cuáles son los cinco eventos fundamentales en Scrum y qué ocurre durante cada uno de ellos?
-4. ¿Cuáles son las tres preguntas que se buscan responder durante la reunión de planificación del sprint?
-5. ¿Qué papel desempeña el propietario del producto en la primera mitad de la reunión de planificación del sprint?
+1. ¿Cuáles son los tres artefactos clave en Scrum y cuál es el propósito de cada uno?
+Pila del producto (Product Backlog):  proporcionar visibilidad y transparencia sobre el trabajo futuro.
+Pila del sprint (Sprint Backlog): sirve que el equipo sepa qué trabajo debe completarse durante el sprint.
+Incremento: sirve para proporcionar una versión potencialmente utilizable del producto al final de cada sprint.
+2. ¿Cuáles son los cinco eventos fundamentales en Scrum ?
+La reunión de planificación del sprint, el scrum diario, la revisión del sprint, la retrospectiva del sprint, el sprint
+3. ¿Cuáles son las tres preguntas que se buscan responder durante la reunión de planificación del sprint?
+- ¿Por qué es valioso este sprint?
+- ¿Qué se puede hacer en el sprint?
+- ¿Cómo se va a realizar el trabajo seleccionado?
+4. ¿Qué papel desempeña el propietario del producto en la primera mitad de la reunión de planificación del sprint?
+El propietario del producto es responsable de exponer las historias de usuario de mayor prioridad y explicar qué se necesita y qué se espera desarrollar en el siguiente sprint. Además, si ha habido cambios significativos en el producto, debe explicar las causas que los han provocado.
 # Enlaces de interés.
