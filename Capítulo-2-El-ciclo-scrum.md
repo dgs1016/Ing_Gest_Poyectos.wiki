@@ -1,3 +1,5 @@
-# Enlace de la editorial.
-# Información del autor.
-# Enlace a la biblioteca.
+# Resumen de contenidos.
+# Glosario de términos.
+# Diagrama conceptual.
+# Preguntas de comprensión.
+# Enlaces de interés.
