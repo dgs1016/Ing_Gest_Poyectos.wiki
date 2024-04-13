@@ -13,6 +13,17 @@ Además de los principios y valores, Scrum se apoya en roles definidos, artefact
 Finalmente, Scrum también permite la flexibilidad mediante la adopción de prácticas adicionales que se adapten a las necesidades específicas del equipo o proyecto, como el Gráfico Burn Down y la Estimación de Póquer, entre otras. En resumen, Scrum es un marco de trabajo ágil completo que se basa en principios, valores, roles, artefactos, eventos y prácticas que trabajan en conjunto para impulsar el éxito de los proyectos de desarrollo de software y más allá.
 
 # Glosario de términos.
+1.	Entrega de valor: Se refiere a proporcionar valor al cliente de manera temprana y continua, colaborando estrechamente con él y comprendiendo su visión.
+2.	Mejora continua: Implica reflexionar constantemente sobre los métodos de trabajo, cuestionando su eficacia y adaptándolos para mejorar tanto los procesos como los productos y servicios.
+3.	Desarrollo iterativo e incremental: Consiste en construir el producto de manera gradual y en ciclos repetitivos, comenzando con un producto mínimo viable y añadiendo incrementos de funcionalidad en cada iteración.
+4.	Ritmo de trabajo sostenible: Se trata de mantener un ritmo de trabajo que evite el agotamiento y la presión excesiva, permitiendo avanzar de manera constante sin comprometer la calidad ni la salud del equipo.
+5.	Atención continua a la excelencia: Implica utilizar técnicas que garanticen la calidad de los productos y servicios, así como detectar y corregir errores de manera anticipada.
+6.	Operativa visible: Consiste en compartir de manera clara y transparente la información relacionada con el proyecto, facilitando la colaboración, identificando impedimentos y manteniendo a todo el equipo informado sobre el estado del producto.
+7.	Cadencia y sincronización global: Se refiere a establecer un ritmo de trabajo y coordinación entre equipos, permitiendo prever la frecuencia de reuniones y entregas, especialmente útil en entornos con múltiples equipos trabajando en productos relacionados.
+8.	Personas sobre procesos: Destaca la importancia de la inteligencia colectiva y el conocimiento tácito del equipo en la calidad del producto, priorizando el talento y compromiso de las personas por encima de los procesos establecidos.
+9.	Asertividad: Es la capacidad de comunicarse de manera clara, honesta y respetuosa, expresando opiniones y necesidades de forma adecuada, lo que facilita la colaboración y resolución de conflictos.
+10.	Propósito común: Se refiere a tener un objetivo compartido y alineado entre todos los miembros del equipo, lo que promueve la cohesión, la colaboración y la motivación para alcanzar resultados satisfactorios.
+
 # Diagrama conceptual.
 # Preguntas de comprensión.
 # Enlaces de interés.
