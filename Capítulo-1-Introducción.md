@@ -9,4 +9,5 @@ Además, el Manifiesto Ágil incluye 12 principios que refuerzan la satisfacció
 # Diagrama conceptual.
 # Preguntas de comprensión.
 # Enlaces de interés.
-https://www.scrummanager.com/blog/author/marta/page/2/
+Marta Palacio es una reconocida autora sobre gestión ágil de proyectos y liderazgo ágil. Su trabajo ha cubierto temas como gestión ágil de proyectos, coaching ágil, gestión remota de equipos, desarrollo de contratos flexibles y precios flexibles. Sus escritos brindan información práctica y detallada sobre estos temas, así como consejos y estrategias para quienes participan en la gestión de proyectos y la implementación de metodologías ágiles. También ha contribuido a herramientas como podcasts y comentado libros relevantes en el campo de la gestión ágil de proyectos. Marta Palacio se ha consolidado como una voz autorizada en el campo de la gestión ágil y ha contribuido al desarrollo y difusión de este enfoque en diversos contextos profesionales.
+En este link, encontramos obras de la autora Marta Palacio: https://www.scrummanager.com/blog/author/marta/page/2/
