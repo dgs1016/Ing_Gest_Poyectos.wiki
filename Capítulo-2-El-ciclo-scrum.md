@@ -1,4 +1,35 @@
 # Resumen de contenidos.
+Scrum es un marco de trabajo ágil para la gestión de proyectos que se basa en la colaboración, la entrega incremental y la adaptación al cambio. Se centra en los siguientes elementos:
+Roles:
+•	Propietario del producto: Define y prioriza los requisitos del producto.
+•	Desarrolladores: Diseñan, construyen y prueban el producto.
+•	Scrum master: Facilita el proceso Scrum y ayuda al equipo a superar obstáculos.
+Artefactos:
+•	Pila del producto: Lista de requisitos del producto, priorizados por el propietario.
+•	Pila del sprint: Lista de tareas que los desarrolladores se comprometen a completar en un sprint.
+•	Incremento: Parte del producto completada en un sprint.
+Eventos:
+•	Sprint: Período de tiempo fijo (1-4 semanas) en el que se completa un incremento.
+•	Reunión de planificación del sprint: El equipo decide qué se incluirá en el próximo sprint.
+•	Scrum diario: Reunión breve (15 minutos) donde los desarrolladores actualizan su progreso y discuten problemas.
+•	Revisión del sprint: El equipo demuestra el incremento a las partes interesadas y recibe comentarios.
+•	Retrospectiva del sprint: El equipo reflexiona sobre el sprint anterior e identifica áreas de mejora.
+Principios:
+•	Autoorganización: Los equipos Scrum son autoorganizados y tienen la libertad de decidir cómo trabajar.
+•	Inspección: Los equipos Scrum inspeccionan su progreso con regularidad y realizan ajustes según sea necesario.
+•	Adaptación: Los equipos Scrum se adaptan a los cambios de forma rápida y flexible.
+Medición y estimación ágil:
+•	Scrum no se centra en la cantidad de trabajo realizado, sino en el que queda pendiente.
+•	Se utilizan unidades relativas de trabajo, como los "puntos de historia".
+•	La velocidad de un equipo se mide en puntos de historia por sprint o por semana.
+•	Es importante diferenciar entre "tiempo ideal" y "tiempo real" a la hora de estimar.
+Beneficios de Scrum:
+•	Mayor entrega de valor al cliente.
+•	Mayor calidad del producto.
+•	Mayor satisfacción del cliente.
+•	Mayor motivación del equipo.
+Scrum es un marco de trabajo ligero y flexible que puede adaptarse a las necesidades de cualquier equipo.
+
 # Glosario de términos.
 1.Equipo Scrum: El equipo que ejecuta el trabajo, compuesto por roles como Desarrollador, Propietario del Producto y Scrum Master.
 
