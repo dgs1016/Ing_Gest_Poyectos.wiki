@@ -1,10 +1,14 @@
 # Resumen de contenidos.
 Scrum es un marco de trabajo ágil para la gestión de proyectos que se basa en la colaboración, la entrega incremental y la adaptación al cambio. Se centra en los siguientes elementos:
 Roles:
+
 •	Propietario del producto: Define y prioriza los requisitos del producto.
+
 •	Desarrolladores: Diseñan, construyen y prueban el producto.
+
 •	Scrum master: Facilita el proceso Scrum y ayuda al equipo a superar obstáculos.
 Artefactos:
+
 •	Pila del producto: Lista de requisitos del producto, priorizados por el propietario.
 •	Pila del sprint: Lista de tareas que los desarrolladores se comprometen a completar en un sprint.
 •	Incremento: Parte del producto completada en un sprint.
