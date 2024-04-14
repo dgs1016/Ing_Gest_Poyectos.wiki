@@ -42,3 +42,5 @@ Los artefactos facilitan el desarrollo de los principios ágiles. Los principale
 
 
 # Enlaces de interés.
+Editora y propietaria de los derechos de distribución:
+http://www.iubaris.com
