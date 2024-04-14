@@ -6,23 +6,23 @@ El Manifiesto Ágil establece valores fundamentales, como priorizar a las person
 
 Además, el Manifiesto Ágil incluye 12 principios que refuerzan la satisfacción del cliente mediante la entrega temprana y continua de software valioso, adaptándose a requisitos cambiantes, colaboración diaria entre empresa y desarrollador, y construcción de proyectos en torno a personas comprometidas. Estos principios también fomentan la comunicación cara a cara, la medición del progreso mediante software funcional, el desarrollo sostenible y la excelencia técnica, entre otros aspectos. En resumen, la gestión ágil enfatiza la adaptabilidad, la entrega de valor y la mejora continua en el desarrollo de software.
 # Glosario de términos.
-1. Gestión ágil:  forma iterativa de gestionar los proyectos de desarrollo de software que se basa en realizar entregas de forma continua y en integrar el feedback del cliente con cada iteración.
+1.Gestión ágil: Forma iterativa de gestionar los proyectos de desarrollo de software que se basa en realizar entregas de forma continua y en integrar el feedback del cliente con cada iteración.
 
-2. Gestión predictiva: trata de la planificación, organización, seguimiento y control de los aspectos de un proyecto para alcanzar los objetivos de este de forma segura y satisfaciendo las especificaciones definidas de plazo y coste.
+2.Gestión predictiva: Trata de la planificación, organización, seguimiento y control de los aspectos de un proyecto para alcanzar los objetivos de este de forma segura y satisfaciendo las especificaciones definidas de plazo y coste.
 
-3. Desarrollo incremental: Es una estrategia de desarrollo de proyectos que se basa en dividir el trabajo en módulos y construir cada uno de manera independiente, integrándolo con las partes anteriores una vez que esté terminado.
+3.Desarrollo incremental: Es una estrategia de desarrollo de proyectos que se basa en dividir el trabajo en módulos y construir cada uno de manera independiente, integrándolo con las partes anteriores una vez que esté terminado.
 
-4. Ingeniería secuencial: Es el proceso de marketing, diseño de ingeniería, fabricación, pruebas y producción donde cada etapa del proceso de desarrollo se lleva a cabo por separado, y la siguiente etapa no puede comenzar hasta que finalice la etapa anterior.
+4.Ingeniería secuencial: Es el proceso de marketing, diseño de ingeniería, fabricación, pruebas y producción donde cada etapa del proceso de desarrollo se lleva a cabo por separado, y la siguiente etapa no puede comenzar hasta que finalice la etapa anterior.
 
-5. Ingeniería concurrente: ciclo de desarrollo caracterizado por la ejecución en paralelo y de forma concurrente de las diferentes fases de ejecución: análisis, diseño, producción, pruebas e integración.
+5.Ingeniería concurrente: Ciclo de desarrollo caracterizado por la ejecución en paralelo y de forma concurrente de las diferentes fases de ejecución: análisis, diseño, producción, pruebas e integración.
 
-6. Conocimiento tácito:  aquel que se utiliza de forma intuitiva e inconsciente, y que se adquiere mediante la propia experiencia, caracterizándose por ser personal y contextual.
+6.Conocimiento tácito: Aquel que se utiliza de forma intuitiva e inconsciente, y que se adquiere mediante la propia experiencia, caracterizándose por ser personal y contextual.
 
-7. Conocimiento explícito: Es el conocimiento que puede ser transmitido de manera formal y sistemática, que está formalmente articulado, codificado y almacenado en diversos medios.
+7.Conocimiento explícito: Es el conocimiento que puede ser transmitido de manera formal y sistemática, que está formalmente articulado, codificado y almacenado en diversos medios.
 
-8. Scrum: es un marco de administración que los equipos utilizan para organizarse por cuenta propia y trabajar para tratar de alcanzar un objetivo común que se basa en iteraciones cortas llamadas "sprints", roles definidos, artefactos y eventos.
+8.Scrum: Es un marco de administración que los equipos utilizan para organizarse por cuenta propia y trabajar para tratar de alcanzar un objetivo común que se basa en iteraciones cortas llamadas "sprints", roles definidos, artefactos y eventos.
 
-9. Manifiesto Ágil: Es un documento que establece los valores y principios fundamentales de la agilidad en el desarrollo de software, que se centra en la importancia de los individuos y su interacción, el software que funciona, la colaboración con el cliente y la respuesta al cambio.
+9.Manifiesto Ágil: Es un documento que establece los valores y principios fundamentales de la agilidad en el desarrollo de software, que se centra en la importancia de los individuos y su interacción, el software que funciona, la colaboración con el cliente y la respuesta al cambio.
 
 # Diagrama conceptual.
 # Preguntas de comprensión.
