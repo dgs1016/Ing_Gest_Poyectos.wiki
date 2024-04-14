@@ -26,4 +26,16 @@ Finalmente, Scrum también permite la flexibilidad mediante la adopción de prá
 
 # Diagrama conceptual.
 # Preguntas de comprensión.
+1. ¿Qué papel desempeña el Scrum Master en el marco Scrum?
+El Scrum Master es quien garantiza que el marco Scrum funcione, moderando las reuniones diarias y gestionando la resolución de impedimentos para mantener el avance del equipo.
+
+2. ¿Cuál es la función del propietario del producto  y cuales son sus dos principales responsabilidades?
+El  propietario del producto es quien toma las decisiones del cliente. Sus principales responsabilidades son:
+* Desarrollo y administración de la pila del producto.
+* Exposición de la visión e historias de usuario, y participación en la reunión de planificación de cada sprint
+
+3. ¿Cuál es la función básica y común de los artefactos principales en el marco Scrum y cuáles son estos artefactos?
+Los artefactos facilitan el desarrollo de los principios ágiles. Los principales son la pila del producto, la pila del sprint y el incremento.
+
+
 # Enlaces de interés.
