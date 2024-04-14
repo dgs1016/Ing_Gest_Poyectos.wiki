@@ -32,6 +32,16 @@ Además, el Manifiesto Ágil incluye 12 principios que refuerzan la satisfacció
 * Definir roles específicos para el equipo, como el Product Owner, el Scrum Master y el Development Team.
 * Utilizar artefactos como la Product Backlog, el Sprint Backlog y el Product Increment.
 * Realizar eventos regulares como la Sprint Planning, la Daily Scrum, la Sprint Review y la Sprint Retrospective.
+2. ¿Cuáles son los cuatro postulados del Manifiesto Ágil?
+* Valoramos a los individuos y su interacción por encima de los procesos y las herramientas.
+* Valoramos el software que funciona por encima de la documentación exhaustiva.
+* Valoramos la colaboración con el cliente por encima de la negociación contractual.
+* Valoramos la respuesta al cambio por encima del seguimiento de un plan.
+3. ¿Por qué la gestión predictiva no es adecuada para todos los proyectos?
+> La gestión predictiva no es adecuada para proyectos en entornos que evolucionan rápidamente o donde los requisitos no son estables al inicio del proyecto. Esto se debe a que:
+* Es difícil predecir con precisión el alcance y el tiempo que se necesitará para completar un proyecto en un entorno cambiante.
+* La rigidez de la planificación predictiva puede dificultar la adaptación a los cambios en los requisitos o las prioridades del cliente.
+* El enfoque en el cumplimiento del plan puede llevar a sacrificar la calidad del producto final o la satisfacción del cliente.
 # Enlaces de interés.
 Marta Palacio es una reconocida autora sobre gestión ágil de proyectos y liderazgo ágil. Su trabajo ha cubierto temas como gestión ágil de proyectos, coaching ágil, gestión remota de equipos, desarrollo de contratos flexibles y precios flexibles. Sus escritos brindan información práctica y detallada sobre estos temas, así como consejos y estrategias para quienes participan en la gestión de proyectos y la implementación de metodologías ágiles. También ha contribuido a herramientas como podcasts y comentado libros relevantes en el campo de la gestión ágil de proyectos. Marta Palacio se ha consolidado como una voz autorizada en el campo de la gestión ágil y ha contribuido al desarrollo y difusión de este enfoque en diversos contextos profesionales.
 En este link, encontramos obras de la autora Marta Palacio: https://www.scrummanager.com/blog/author/marta/page/2/
