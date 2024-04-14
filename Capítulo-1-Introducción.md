@@ -27,8 +27,7 @@ Además, el Manifiesto Ágil incluye 12 principios que refuerzan la satisfacció
 # Diagrama conceptual.
 # Preguntas de comprensión.
 1. ¿Qué es Scrum y cuáles son sus principales características?
-
-Scrum es un marco de trabajo de gestión ágil popular que se basa en los principios del Manifiesto Ágil. Se caracteriza por:
+> Scrum es un marco de trabajo de gestión ágil popular que se basa en los principios del Manifiesto Ágil. Se caracteriza por:
 * Utilizar un desarrollo incremental iterativo con ciclos de trabajo cortos llamados sprints.
 * Definir roles específicos para el equipo, como el Product Owner, el Scrum Master y el Development Team.
 * Utilizar artefactos como la Product Backlog, el Sprint Backlog y el Product Increment.
