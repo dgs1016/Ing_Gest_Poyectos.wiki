@@ -25,6 +25,7 @@ Finalmente, Scrum también permite la flexibilidad mediante la adopción de prá
 10.	Propósito común: Tener un objetivo compartido y alineado entre todos los miembros del equipo, lo que promueve la cohesión, la colaboración y la motivación para alcanzar resultados satisfactorios.
 
 # Diagrama conceptual.
+![Ciclo scrum](https://github.com/dgs1016/Ing_Gest_Poyectos/assets/162567792/be701883-2f96-43cb-a22e-53064b582fd7)
 # Preguntas de comprensión.
 1. ¿Qué papel desempeña el Scrum Master en el marco Scrum?
 
