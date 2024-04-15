@@ -25,6 +25,8 @@ Además, el Manifiesto Ágil incluye 12 principios que refuerzan la satisfacció
 9.Manifiesto Ágil: Es un documento que establece los valores y principios fundamentales de la agilidad en el desarrollo de software, que se centra en la importancia de los individuos y su interacción, el software que funciona, la colaboración con el cliente y la respuesta al cambio.
 
 # Diagrama conceptual.
+![Diagrama sin título](https://github.com/dgs1016/Ing_Gest_Poyectos/assets/162352847/d956ed47-4bf3-46ff-bdf2-666576dd8929)
+
 # Preguntas de comprensión.
 1. ¿Qué es Scrum y cuáles son sus principales características?
 > Scrum es un marco de trabajo de gestión ágil popular que se basa en los principios del Manifiesto Ágil. Se caracteriza por:
