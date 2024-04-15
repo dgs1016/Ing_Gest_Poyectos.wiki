@@ -33,6 +33,8 @@ Los beneficios de Scrum incluyen una mayor entrega de valor al cliente, calidad 
 
 12.Estimación sin puntos de historia: Método alternativo de estimación que no utiliza puntos de historia, sino otras unidades de medida (como horas o días) para evaluar el esfuerzo necesario para completar una tarea.
 # Diagrama conceptual.
+![Diagrama ciclo scrum](https://github.com/dgs1016/Ing_Gest_Poyectos/assets/161504004/44567ec4-8d38-4e70-ac09-afcb9d259ecc)
+
 # Preguntas de comprensión.
 1. ¿Cuáles son los tres artefactos clave en Scrum y cuál es el propósito de cada uno?
 - Pila del producto (Product Backlog):  proporcionar visibilidad y transparencia sobre el trabajo futuro.
