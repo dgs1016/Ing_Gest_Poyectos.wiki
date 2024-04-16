@@ -49,4 +49,6 @@ Los beneficios de Scrum incluyen una mayor entrega de valor al cliente, calidad 
 4. ¿Qué papel desempeña el propietario del producto en la primera mitad de la reunión de planificación del sprint?
 - El propietario del producto es responsable de exponer las historias de usuario de mayor prioridad y explicar qué se necesita y qué se espera desarrollar en el siguiente sprint. Además, si ha habido cambios significativos en el producto, debe explicar las causas que los han provocado.
 # Enlaces de interés.
-Este libro le puedes descargar y leer gratuitamente en el siguiente enlace:https://www.scrummanager.com/files/scrum_master.pdf
+Este libro le puedes descargar y leer gratuitamente en el siguiente enlace:
+
+https://www.scrummanager.com/files/scrum_master.pdf
